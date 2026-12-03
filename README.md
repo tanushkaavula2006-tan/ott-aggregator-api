@@ -200,3 +200,7 @@ services:
 
 volumes:
   pgdata:
+
+## Health Check
+
+Check API, PostgreSQL, and Redis availability using GET /api/v1/health.
